@@ -1,7 +1,7 @@
 # 바이러스 파이프
 
 ## 문제
-[프로그래머스 - 바이러스 파이프](https://school.programmers.co.kr/learn/courses/30/lessons/468373?language=python3)
+[프로그래머스 - 바이러스 파이프](https://school.programmers.co.kr/learn/courses/30/lessons/468373)
 
 ## 주요 제한사항
 - 배양체 수 `n`은 최대 100개이며, `n-1`개의 파이프로 연결된 트리 모양이다.
